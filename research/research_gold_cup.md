@@ -388,5 +388,6 @@ Credit   : Id Software, Jeff "Stecki" Garstecki
 * [Checkered Flag-Gold Cup](https://www.moddb.com/mods/checkered-flag-gold-cup)
 * https://www.quaddicted.com/files/idgames2/planetquake/goldcup/
 * https://www.quaddicted.com/files/mirrors/ftp.planetquake.com/goldcup/
+* https://www.quaddicted.com/files/idgames2/planetquake/lucid/goldcup/
 * https://web.archive.org/web/20001004095140/http://ftp.sunet.se/pub/pc/games/idgames2/planetquake/goldcup/
 
